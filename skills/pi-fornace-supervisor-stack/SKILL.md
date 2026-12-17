@@ -117,6 +117,8 @@ surface ref directly; it re-verifies anyway (surface indices shift).
 
 ## Operating the supervisor (for the user-facing session)
 
+Own follow-through. When a result is pending, inspect what you can directly, keep the existing completion signal live and integrate the result. Take the next authorized action. Never present your own unfinished work as an external circumstance. Lead with the actual outcome. Cut defensive caveats and descriptions by negation. State material failures and consequences plainly.
+
 - The user talks to the supervisor surface from now on. Milestone reports and
   decision questions arrive there.
 - If the invoking session must relay something urgent (safety, spend
